@@ -1,4 +1,4 @@
-# PrácticaPE — Frontend
+PrácticaPE — Frontend
 
 Interfaz web de **PrácticaPE**: React 19 + JSX + Tailwind CSS, con Vite.
 Plataforma peruana de prácticas preprofesionales y primer empleo en Piura.
@@ -51,7 +51,8 @@ npm run lint         # oxlint
 Los componentes de perfil, paneles, postulaciones y notificaciones siguen en `src/pages/` pero
 **ninguna ruta los monta**: el alcance público es consulta y contacto.
 
-## Despliegue
+
+## El Despliegue
 
 El backend puede servir este build directamente:
 
