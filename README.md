@@ -52,7 +52,7 @@ Los componentes de perfil, paneles, postulaciones y notificaciones siguen en `sr
 **ninguna ruta los monta**: el alcance público es consulta y contacto.
 
 
-## El Despliegue
+##  Despliegue
 
 El backend puede servir este build directamente:
 
