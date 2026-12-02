@@ -20,5 +20,4 @@ coverage/
 *.db
 *.db-shm
 *.db-wal
-!demo/
-!demo/practicape-demo.db
+!practicape-demo.db

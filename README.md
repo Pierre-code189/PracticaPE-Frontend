@@ -8,7 +8,7 @@ Plataforma peruana de prácticas preprofesionales y primer empleo en Piura.
 
 ## Base de datos incluida
 
-`demo/practicape-demo.db` es la base real que usa la demo: **99 ofertas** (83 publicadas,
+`practicape-demo.db` es la base real que usa la demo: **99 ofertas** (83 publicadas,
 15 pendientes de moderación y 1 rechazada), recolectadas de fuentes públicas peruanas con
 el panel `/scraping`. Viaja con el repo para que el proyecto se pueda mostrar sin depender de
 un servidor.
@@ -21,13 +21,13 @@ La base completa (API incluida) vive en el repo **[PracticaPE-Backend](https://g
 que la carga solo en el primer arranque del contenedor:
 
 ```bash
-docker compose up -d --build   # DEMO_DB=1 copia demo/practicape-demo.db a /app/data/
+docker compose up -d --build   # DEMO_DB=1 copia practicape-demo.db a /app/data/
 ```
 
 Para revisarla sin levantar nada:
 
 ```bash
-sqlite3 demo/practicape-demo.db "select status, count(*) from jobs group by status;"
+sqlite3 practicape-demo.db "select status, count(*) from jobs group by status;"
 ```
 
 ## Stack
