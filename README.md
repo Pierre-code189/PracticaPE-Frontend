@@ -6,7 +6,7 @@ Plataforma peruana de prácticas preprofesionales y primer empleo en Piura.
 > La API vive en el repo aparte **[PracticaPE-Backend](https://github.com/Pierre-code189/PracticaPE-Backend)**.
 > Este repo es solo el código de la interfaz y su design system.
 
-## Base de datos incluida
+## Base de datos incluida 
 
 `practicape-demo.db` es la base real que usa la demo: **99 ofertas** (83 publicadas,
 15 pendientes de moderación y 1 rechazada), recolectadas de fuentes públicas peruanas con
@@ -38,7 +38,7 @@ sqlite3 practicape-demo.db "select status, count(*) from jobs group by status;"
 - **Vitest + Testing Library** para los tests.
 - **Vite 8** como bundler y servidor de desarrollo.
 
-## Puesta en marcha
+## Puesta en Marcha
 
 ```bash
 cd frontend-react
