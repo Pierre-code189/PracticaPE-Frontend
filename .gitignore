@@ -13,3 +13,12 @@ dist/
 .DS_Store
 node_modules/
 coverage/
+
+# SQLite — la BD de PRODUCCIÓN nunca se versiona.
+# Excepción única: la copia de demostración que sí viaja con el repo,
+# sanitizada (sin contraseñas, teléfonos ni datos de postulaciones).
+*.db
+*.db-shm
+*.db-wal
+!demo/
+!demo/practicape-demo.db
