@@ -30,7 +30,7 @@ vacíos y no rompe.
 ```bash
 npm run build        # salida en frontend-react/dist/
 npm run preview      # sirve el build localmente
-npm test -- --run    # 101 tests
+npm test -- --run    # 107 tests
 npm run lint         # oxlint
 ```
 
@@ -44,12 +44,13 @@ npm run lint         # oxlint
 | `/mapa` | Mapa Leaflet por distrito |
 | `/empresas` | Directorio de empresas |
 | `/guias` | Guías y ayuda |
+| `/scraping` | Panel de demostración del recolector (token en `x-scraper-token`) |
 | `/contacto` | Contacto |
+| `/reclamaciones` | Libro de reclamaciones |
 | `/privacidad`, `/terminos` | Avisos legales |
-| `/auth` | Registro/login por OTP |
 
-Los componentes de perfil, paneles, postulaciones y notificaciones siguen en `src/pages/` pero
-**ninguna ruta los monta**: el alcance público es consulta y contacto.
+El sitio es solo de consulta: las pantallas de administración, panel, perfiles, postulaciones
+y publicación se eliminaron. La API del backend sigue exponiendo esas rutas para la demo.
 
 
 ##  Despliegue
