@@ -6,6 +6,30 @@ Plataforma peruana de prácticas preprofesionales y primer empleo en Piura.
 > La API vive en el repo aparte **[PracticaPE-Backend](https://github.com/Pierre-code189/PracticaPE-Backend)**.
 > Este repo es solo el código de la interfaz y su design system.
 
+## Base de datos incluida
+
+`demo/practicape-demo.db` es la base real que usa la demo: **99 ofertas** (83 publicadas,
+15 pendientes de moderación y 1 rechazada), recolectadas de fuentes públicas peruanas con
+el panel `/scraping`. Viaja con el repo para que el proyecto se pueda mostrar sin depender de
+un servidor.
+
+Está saneada: los usuarios son cuentas de ejemplo (`@oculto.local`) sin contraseñas ni teléfonos,
+y las tablas de postulaciones, OTP y contactos están vacías. No contiene credenciales ni datos
+personales.
+
+La base completa (API incluida) vive en el repo **[PracticaPE-Backend](https://github.com/Pierre-code189/PracticaPE-Backend)**,
+que la carga solo en el primer arranque del contenedor:
+
+```bash
+docker compose up -d --build   # DEMO_DB=1 copia demo/practicape-demo.db a /app/data/
+```
+
+Para revisarla sin levantar nada:
+
+```bash
+sqlite3 demo/practicape-demo.db "select status, count(*) from jobs group by status;"
+```
+
 ## Stack
 
 - **React 19** con `react-router-dom` (`BrowserRouter`, rutas sin `#`).
